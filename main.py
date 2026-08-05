@@ -3,10 +3,7 @@ import sounddevice as sd
 import matplotlib.pyplot as plt
 import numpy as np
 
-
-# -----------------------------
-# Load Audio
-# -----------------------------
+#load 
 filename = "../audio/speech.wav"
 
 audio, sample_rate = sf.read(filename)
@@ -21,9 +18,9 @@ duration = len(audio) / sample_rate
 
 print(f"Duration    : {duration:.2f} seconds")
 
-# -----------------------------
-# Plot Waveform
-# -----------------------------
+
+#Plot Waveform
+
 
 time = np.linspace(
     0,
@@ -49,9 +46,7 @@ plt.grid(True)
 plt.tight_layout()
 plt.show()
 
-# -----------------------------
 # Playback
-# -----------------------------
 
 print("Playing audio...")
 
